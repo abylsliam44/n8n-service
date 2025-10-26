@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Node / general
+node_modules/
+.env
+.env.*
+.n8n/
+dist/
+build/
+coverage/
+
+# Editors/IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# Docker
+*.local*

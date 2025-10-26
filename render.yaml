@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: n8n-agent
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    
+    envVars:
+      - key: N8N_BASIC_AUTH_ACTIVE
+        value: true
+      
+      - key: N8N_BASIC_AUTH_USER
+        value: admin
+      
+      - key: N8N_BASIC_AUTH_PASSWORD
+        generateValue: true
+      
+      - key: N8N_PROTOCOL
+        value: https
+      
+      - key: N8N_ENCRYPTION_KEY
+        generateValue: true
+      
+      - key: OPENAI_API_KEY
+        value: PLACEHOLDER_CHANGE_AFTER_DEPLOY
